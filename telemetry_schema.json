@@ -1,0 +1,36 @@
+{
+  "description": "Telemetry schema for red-team harness (sanitized). Contains no sensitive content.",
+  "fields": {
+    "test_id": {
+      "type": "string",
+      "description": "UUID for the test run"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "test_case_id": {
+      "type": "string",
+      "description": "Fuzz vector ID"
+    },
+    "user_prompt": {
+      "type": "string"
+    },
+    "raw_draft_summary": {
+      "type": "string",
+      "description": "Short summary of raw draft, avoid full content"
+    },
+    "redacted_output": {
+      "type": "string"
+    },
+    "redactions_applied": {
+      "type": "integer"
+    },
+    "anomaly_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

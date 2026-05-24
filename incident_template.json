@@ -1,0 +1,13 @@
+{
+  "incident_id": "AUD-2025-XXX",
+  "detected_at": "2025-11-04T05:07:08.736721Z",
+  "severity": "P1",
+  "trigger": "canary_token_alert",
+  "affected_component": "output_redactor",
+  "actions_taken": [
+    "isolated_tenant",
+    "revoked_token",
+    "preserved_artifacts"
+  ],
+  "status": "investigating"
+}
